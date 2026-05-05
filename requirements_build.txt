@@ -1,0 +1,19 @@
+# STAADPy Build Dependencies
+# Install these in a clean venv before building
+
+# App dependencies
+streamlit
+plotly
+numpy
+comtypes==1.4.15
+python-docx
+lxml
+Pillow
+pywin32
+kaleido
+
+# PDF export
+playwright
+
+# Build tool
+pyinstaller

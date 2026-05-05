@@ -1,0 +1,31 @@
+# Virtual environments
+build_venv/
+dev_venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Test artifacts
+test_screenshots/
+test_stage*.png
+
+# IDE
+.vscode/
+.idea/
+
+# OMC state (session-specific)
+.omc/state/
+
+# Logs
+*.log
+build_log.txt
+
+# Claude Code local settings
+.claude/
