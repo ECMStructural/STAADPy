@@ -1,0 +1,7 @@
+streamlit
+plotly
+numpy
+python-docx
+lxml
+Pillow
+kaleido
